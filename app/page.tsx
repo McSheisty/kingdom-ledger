@@ -289,17 +289,8 @@ export default function Home() {
       </header>
 
       <main id="top" className="container">
-        <section className="hero">
-          <div className="hero-copy"><p className="eyebrow"><span className="eyebrow-line"/> THE MERCHANT&apos;S ADVANTAGE</p>
-            <h1>Know the market.<br/><i>Own the journey.</i></h1>
-            <p className="hero-subtitle">Choose a good, compare towns, and plan your next trade across Calradia. Your observations turn scattered prices into a clearer path forward.</p>
-            <div className="hero-meta"><span><span className="meta-dot"/> {TOWNS.length} towns on the map</span><span className="meta-divider"/><span>Prices change in game. Always verify before trading.</span></div>
-          </div>
-          <div className="hero-seal" aria-hidden="true"><div className="seal-ring"><span className="seal-n">N</span><span className="seal-e">E</span><span className="seal-s">S</span><span className="seal-w">W</span><span className="seal-star">✦</span></div><span className="seal-caption">TRADE WITH INTENT</span></div>
-        </section>
-
         <section className="desk" aria-label="Trade map and planner">
-          <div className="desk-heading"><div><p className="eyebrow muted">01 / EXPLORE THE MARKET</p><h2>The trade map <span className="heading-rule"/></h2></div><div className="sample-control"><div><strong>Illustrative prices</strong><small>Invented examples for exploring the app</small></div><button type="button" className={`switch ${showSamples ? "switch--on" : ""}`} aria-label="Show illustrative sample prices" aria-pressed={showSamples} onClick={() => setShowSamples((v) => !v)}><span/></button></div></div>
+          <div className="desk-heading"><div><p className="eyebrow muted">01 / EXPLORE THE MARKET</p><h1>The trade map <span className="heading-rule"/></h1></div><div className="sample-control"><div><strong>Illustrative prices</strong><small>Invented examples for exploring the app</small></div><button type="button" className={`switch ${showSamples ? "switch--on" : ""}`} aria-label="Show illustrative sample prices" aria-pressed={showSamples} onClick={() => setShowSamples((v) => !v)}><span/></button></div></div>
 
           <div className="desk-grid">
             <aside className="goods-panel panel"><div className="panel-overline"><SlidersHorizontal size={14}/> YOUR CARGO</div><h3>What are you trading?</h3><p className="panel-help">Select a good to see what your recorded markets reveal.</p>
